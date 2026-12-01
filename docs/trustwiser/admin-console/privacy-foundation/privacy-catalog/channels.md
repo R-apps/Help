@@ -63,4 +63,4 @@ Then, select **Import** (![](<../../../../.gitbook/assets/Import from Excel.png>
 <mark style="color:$warning;">**Queries**</mark><mark style="color:$warning;">:</mark>
 
 * <mark style="color:$warning;">Cards do not display the health status. Then, how can we filter the cards by health?</mark>
-* <mark style="color:$warning;">Cards show the tag "Approved" but there is no approval process involved. And if all are approved by default, what is the significance in displaying this tag?</mark>
+* <mark style="color:$warning;">Cards show the tag "Approved," but there is no approval process involved. And if all are approved by default, what is the significance in displaying this tag?</mark>

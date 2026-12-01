@@ -49,7 +49,7 @@ Use the controls in the "Actions" column of the Users table to maintain user acc
 * Select the **Edit** (<img src="../../../.gitbook/assets/Edit User - icon (1).png" alt="" data-size="original">) option to modify a user's name, role, or department.
 * Select the **Delete** (<img src="../../../.gitbook/assets/Delete user.png" alt="" data-size="original">) to permanently remove a user account from the tenant.
 
-**Observations**:
+<mark style="color:$warning;">**Observations**</mark><mark style="color:$warning;">:</mark>
 
-* Action icons are differently colored from other web pages of TrustWiser.&#x20;
-* There is no option to import users in bulk.
+* <mark style="color:$warning;">Action icons are differently colored from other web pages of TrustWiser.</mark>&#x20;
+* <mark style="color:$warning;">There is no option to import users in bulk.</mark>

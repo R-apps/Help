@@ -56,6 +56,6 @@ Use **View** (![](<../../../.gitbook/assets/View complaint - icon.png>)) tox vie
 
 <div align="left" data-with-frame="true"><figure><img src="../../../.gitbook/assets/Privacy Operations - Privacy Requests (DSR) - Details.png" alt=""><figcaption></figcaption></figure></div>
 
-<mark style="color:$warning;">**UI Observations**</mark><mark style="color:$warning;">:</mark>
+<mark style="color:$warning;">**UX Observations**</mark><mark style="color:$warning;">:</mark>
 
-* <mark style="color:$warning;">Tooltip missing for View icon in both tabs.</mark>
+* <mark style="color:$warning;">The tooltip is missing for View icon in both tabs.</mark>

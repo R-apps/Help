@@ -69,10 +69,7 @@ This is available in the **Edit Partner** option. When you run it, it guides you
 * To rearrange, hover over a partner information card and use the **Drag to reorder** icon (![](<../../../../.gitbook/assets/image (48).png>)) to drag and place it in the required position.
 * Switch between **Cards View** (![](<../../../../.gitbook/assets/Cards View icon.png>)) and **Table View** (![](<../../../../.gitbook/assets/Table View icon.png>)) to display the partners in your preferred layout.
 
-
-
 <mark style="color:$warning;">**Queries**</mark><mark style="color:$warning;">:</mark>
 
 * <mark style="color:$warning;">While editing, I noticed usage of terms 'Save Changes' & 'Update'. Can this term be standardized and use consistently across the platform?</mark>
 * <mark style="color:$warning;">Cards show the tag "Approved" but there is no approval workflow involved. Quite confusing. And if all are approved by default, what is the significance in displaying this tag?</mark>
-* <mark style="color:$warning;">Run Assessment - What happens when we submit it? Where</mark>&#x20;

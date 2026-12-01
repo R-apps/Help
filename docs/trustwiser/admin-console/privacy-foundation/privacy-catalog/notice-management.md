@@ -58,14 +58,12 @@ Then, select **Import** (![](<../../../../.gitbook/assets/Import from Excel.png>
 * Use **Clone** (![](<../../../../.gitbook/assets/Clone Icon (1).png>)) to create a copy of a notice.
 * Use **Delete** (![](<../../../../.gitbook/assets/Delete Icon.png>)) to remove a notice that is no longer required.
 * Use **Refresh** (![](<../../../../.gitbook/assets/Refresh icon.png>)) to load all the notices added to date.
-* To export the data fields to an excel file, select **Export** (![](<../../../../.gitbook/assets/Export to Excel.png>)).
+* To export the data fields to an Excel file, select **Export** (![](<../../../../.gitbook/assets/Export to Excel.png>)).
 * Filter notices by type or search by its name.
 * Switch between **Cards View** (![](<../../../../.gitbook/assets/Cards View icon.png>)) and **Table View** (![](<../../../../.gitbook/assets/Table View icon.png>)) to display the notices in your preferred layout.
-
-
 
 <mark style="color:$warning;">**UX Observations**</mark><mark style="color:$warning;">:</mark>
 
 * <mark style="color:$warning;">**Terminology Consistency**</mark><mark style="color:$warning;">: Although the terms - 'Add' and 'Create', both are correct in terms of functionality, use one standard term (Add or Create) consistently across the platform.</mark>&#x20;
 * <mark style="color:$warning;">**Inform Message**</mark><mark style="color:$warning;">: This is unclear. Consider using "Message Content" or "Notice Content".</mark>
-* <mark style="color:$warning;">**Metric Labels**</mark><mark style="color:$warning;">: Clarify the metric labels and their definitions. If these represent notice types, consider</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">**Display-only notices**</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">and</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">**Decision-based**</mark> <mark style="color:$warning;">**notices**</mark><mark style="color:$warning;">. If they represent usage or status, label them accordingly.</mark><br>
+* <mark style="color:$warning;">**Metric Labels**</mark><mark style="color:$warning;">: Clarify the metric labels and their definitions. If these represent notice types, consider</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">**display-only notices**</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">and</mark> <mark style="color:$warning;"></mark><mark style="color:$warning;">**decision-based**</mark> <mark style="color:$warning;">**notices**</mark><mark style="color:$warning;">. If they represent usage or status, label them accordingly.</mark><br>
