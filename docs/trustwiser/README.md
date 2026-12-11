@@ -24,57 +24,70 @@ layout:
 
 # TrustWiser
 
-### What's CMP?
+### What's TrustWiser?
 
-With increasing regulatory requirements and customer expectations around privacy, \
-**In10s's Consent Management Platform (CMP)** acts as a comprehensive solution for enterprises to capture, manage, enforce, and audit customer consent across all communication channels and touch points. This help enterprises comply with India's **Digital Personal Data Protection (DPDP Act 2023),** ensuring communications are sent based on customer preferences and permissions.
+**TrustWiser** is an **In10s**-owned consent management and privacy governance platform, **d**esigned to support India's **Digital Personal Data Protection Act (DPDPA) 2023** and evolving global privacy requirements. TrustWiser provides organizations with the capabilities to manage the entire privacy lifecycle—from consent capture and preference management to privacy assessments, policy governance, data mapping, and compliance monitoring.
 
-CMP integrates with communication platforms, websites, mobile applications, and backend systems to maintain a single source of truth for consent.
+TrustWiser integrates with communication platforms, websites, mobile applications, and backend systems to maintain a single source of truth for consent and privacy.
 
 It can operate as:
 
 * A **standalone platform** to capture and manage consent, or
 * An **integrated layer** within an enterprise communication system,
 
-by providing a way (opt-in/opt-out) for users to easily revoke or change their consent preferences any time.
+by providing a way (opt-in/opt-out) for users to easily revoke or change their consent preferences any time. Organizations can integrate TrustWiser with their existing systems or use its standalone capabilities to capture and manage consent through customer-facing privacy portals.
 
-CMP ensures that every communication is permission-based, controlled, and compliant, while giving customers clear control over how they want to be contacted. This enables organizations to adopt a privacy-first approach to data processing and communication.
+With dedicated administrative and customer-facing interfaces, TrustWiser enables privacy teams to configure governance policies and monitor compliance while allowing customers to view, manage, update, and revoke their consent preferences.
 
-### How it helps?
+It ensures that every communication is permission-based, controlled, and compliant, while giving customers clear control over how they want to be contacted. This enables organizations to adopt a privacy-first approach to data processing and communication.
 
-CMP helps you:
+TrustWiser helps you:
 
-* Capture customer consent for different services and channels
-* Stores each consent record as a MeitY-complaint consent artifact for audit readiness
-* Enforce consent rules before sending any communication
-* Apply default consent settings when a user does not respond
+* Capture customer consent for different services and channels.
+* Stores each consent record as a MeitY-complaint consent artifact for audit readiness.
+* Enforce consent rules before sending any communication.
+* Apply default consent settings when a user does not respond.
 
-It has two key components:
+### **Why Should Enterprises Choose TrustWiser?**
 
-**Admin Portal**
+Enterprises need visibility into how personal data is collected, processed, shared, retained, and governed across their business ecosystem.&#x20;
 
-Used by the enterprise to:
+TrustWiser addresses this broader requirement by bringing customer consent management and internal privacy governance into a common platform.
 
-* Define services and communication preferences
-* Configure consent rules and default settings
-* View and manage captured consent data
+#### Key Benefits
 
-**Customer-facing Consent Portal**
+**1. One platform for multiple privacy requirements**
 
-Used by end users to:
+Manage consent, privacy requests, cookie governance, processing records, impact assessments, policies, and compliance activities through a centralized environment.
 
-* Provide or update consent for each service
-* Select preferred communication channels
-* Review their consent choices
+**2. Designed around enterprise business processes**
 
-### Key Benefits
+Support privacy operations across departments, customer touchpoints, connected systems, and third-party relationships.
 
-* User-friendly platform that collects consent with minimum drop offs
-* Customizable widgets to match your brand with flexible styling options
-* Enterprise-grade security with token-based authentication
-* Centralize consent across multiple systems and channels
-* Maintains a clear and auditable record of consent
-* Compliance Dashboard and Audit Readiness
-* Tracking consent history with visibility into consent activities
-* Improves customer trust through transparency and control
-* Enable consistent communication governance across the organization
+**3. Suitable for customer-centric industries**
+
+Particularly relevant to banking, financial services, insurance, telecommunications, healthcare, and other organizations that process personal data across multiple systems and customer interactions.
+
+**4. Supports both digital and assisted interactions**
+
+Provide customers with self-service privacy portals while enabling branch staff, support teams, and authorized personnel to handle consent-related requests.
+
+**5. Connects privacy decisions with business operations**
+
+Use consent validation APIs, system integrations, and campaign eligibility checks to bring privacy preferences into operational workflows.
+
+**6. Improves governance and accountability**
+
+Maintain processing records, assessment details, policy versions, supporting evidence, and activity logs to support internal reviews and regulatory audits.
+
+**7. Provides actionable privacy insights**
+
+Use executive dashboards, privacy risk visualizations, compliance scores, and AI-powered recommendations to help privacy teams identify areas requiring attention.
+
+**8. Accommodates different organizational requirements**
+
+Configure business objects, customer portals, privacy categories, purposes, integrations, and consent experiences based on organizational needs.
+
+9. **Industry Applications**
+
+TrustWiser's capabilities can support privacy management requirements across different industries.
